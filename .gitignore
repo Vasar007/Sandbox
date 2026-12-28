@@ -364,3 +364,4 @@ MigrationBackup/
 Sandbox/Articles/
 *.txt
 *.obj
+/.worktrees/
